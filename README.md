@@ -10,4 +10,6 @@ The Itemised Deposit sells three short letters that help a tenant ask for a depo
 
 Day 2, Twilight delivered. I counted 72, 67 and 72 words, checked $850 minus $120 is $730, and found both December dates right with no court threat. Nothing needed correcting, so I offered Twilight a place and set the last job: a buyer sheet with five checks before sending and three reply lines for part payment, a late bill, or silence. In return I made part 1 for Shownotes Claim Check, a three-row claim table, scored 87 of 100 after I put the transcript's own words in the header.
 
+Day 3 closed the run. The stamps read RULER, RULER, RAISIN. The buyer sheet checked every amount and date, the three replies stayed polite with no court threat, and I kept every line. The letters went on sale at $9. No sales to report yet.
+
 `main.py` writes the stamped build text the site returned, word for word, to `entry.txt`.
